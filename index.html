@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mallam Chaitanya - Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .resume {
+      width: 900px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+    }
+
+    .sidebar {
+      background: #1e293b;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 4px solid #38bdf8;
+  margin-bottom: 15px;
+}
+
+
+    .sidebar h2 {
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .sidebar p {
+      font-size: 14px;
+      color: #cbd5e1;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .section h3 {
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #38bdf8;
+    }
+
+    .section ul {
+      list-style: none;
+    }
+
+    .section ul li {
+      font-size: 13px;
+      margin-bottom: 8px;
+      color: #e2e8f0;
+    }
+
+    .content {
+      padding: 30px 35px;
+    }
+
+    .content-section {
+      margin-bottom: 25px;
+    }
+
+    .content-section h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #0f172a;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 3px;
+    }
+
+    .content-section p {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .item {
+      margin-bottom: 15px;
+    }
+
+    .item h4 {
+      font-size: 15px;
+      color: #0f172a;
+    }
+
+    .item span {
+      font-size: 13px;
+      color: #64748b;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .resume {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="resume">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img src="cv.jpg" alt="Mallam Chaitanya" class="profile-img" />
+
+      <h2>Mallam Chaitanya</h2>
+      <p>B.Tech CSE Student</p>
+
+      <div class="section">
+        <h3>Contact</h3>
+        <ul>
+          <li>Email: mallamchaitanya2005@gmail.com</li>
+          <li>Phone: +91-9346992922</li>
+          <li>Location: Hyderabad, India</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Skills</h3>
+        <ul>
+          <li>Python, Java, C</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>React.js</li>
+          <li>Node.js, MySQL</li>
+          <li>Git, AWS</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Coding Profiles</h3>
+        <ul>
+          <li>Hackerrank – 150+ Problems</li>
+          <li>Leetcode – 110+ Problems</li>
+          <li>CodeChef – 100+ Problems</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+      <div class="content-section">
+        <h2>Profile</h2>
+        <p>
+          Motivated Computer Science student with strong problem-solving skills
+          and experience in full-stack and deep learning projects.
+          Passionate about building scalable applications and improving coding efficiency.
+        </p>
+      </div>
+
+      <div class="content-section">
+        <h2>Education</h2>
+        <div class="item">
+          <h4>B.Tech in Computer Science and Engineering</h4>
+          <span>Institute of Aeronautical Engineering • 2023 – 2027 • CGPA: 8.27</span>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h2>Internships</h2>
+        <div class="item">
+          <h4>Deep Learning Intern – MSME (CITD)</h4>
+          <span>May 2025</span>
+          <p>Worked on Neural Networks and CNNs using Python, TensorFlow, and Keras.</p>
+        </div>
+
+        <div class="item">
+          <h4>Full Stack Intern – Octacomm Technologies</h4>
+          <span>May 2024</span>
+          <p>Developed an inclusive E-Learning platform using MERN stack technologies.</p>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h2>Projects</h2>
+        <div class="item">
+          <h4>Stone Paper Scissors Game</h4>
+          <p>Interactive browser game using HTML, CSS, JavaScript.</p>
+        </div>
+
+        <div class="item">
+          <h4>Tic-Tac-Toe Game</h4>
+          <p>Responsive game with win/draw detection using JavaScript.</p>
+        </div>
+
+        <div class="item">
+          <h4>Amazon Clone</h4>
+          <p>Static Amazon homepage replica using HTML & CSS.</p>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h2>Certifications</h2>
+        <p>
+          NPTEL DBMS | Hackerrank SQL | Hackerrank Python
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
